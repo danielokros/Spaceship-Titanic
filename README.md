@@ -79,7 +79,7 @@ Follow these steps to run the solution and generate the `submission.csv` file.
 ### Execution
 
 1.  Launch Jupyter Notebook or JupyterLab.
-2.  Open `Spaceship_Titanic_aistudio_81870_best_treshold.ipynb`.
+2.  Open `Spaceship_Titanic.ipynb`.
 3.  Run all cells sequentially from top to bottom.
 
 The notebook will automatically:
