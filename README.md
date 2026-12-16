@@ -97,7 +97,7 @@ The notebook will automatically:
 ├── spaceship-titanic/
 │   ├── train.csv
 │   └── test.csv
-├── Spaceship_Titanic_aistudio_81870_best_treshold.ipynb
+├── Spaceship_Titanic.ipynb
 ├── submission.csv
 └── README.md
 ```
